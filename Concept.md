@@ -19,3 +19,11 @@ Stefan Kiegerl
 
 ### Interaction - Delete Product
 ![Pasted image 20231106183954](https://github.com/stk-ams/hofer_cart_ios/assets/18614130/3c770836-234d-4587-924a-5715264619ee)
+
+## Top success criteria/features
+1. Perfectly Sorted List
+1. Biometric Authentication
+1. Local Persistency
+1. Unit Tests
+1. Multi-Language Support
+
